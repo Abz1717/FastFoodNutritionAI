@@ -16,7 +16,6 @@ using System.Collections.Generic;
 using System.Globalization;
 using System.IO;
 using System.Security.AccessControl;
-using System.Windows.Forms;
 using System.ComponentModel;
 using System.Data;
 using System.Drawing;
@@ -26,9 +25,6 @@ using System.Threading.Tasks;
 using System.Net;
 using System.CodeDom;
 using System.Xml.Linq;
-using static System.Windows.Forms.AxHost;
-using static System.Windows.Forms.VisualStyles.VisualStyleElement;
-using System.Windows.Forms.VisualStyles;
 
 namespace FastFoodNutritionAI
 {
