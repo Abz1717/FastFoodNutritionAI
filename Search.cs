@@ -18,7 +18,6 @@ using System.IO;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
-using System.Windows.Forms;
 using Wintellect.PowerCollections;
 using static FastFoodNutritionAI.Node;
 using System.Security.Cryptography;
@@ -216,7 +215,7 @@ namespace FastFoodNutritionAI
         }
 
         // search by choosing for the node with the lowest value of path cost to that node + estimated value from that node
-        private Node AStarSearch(Problem problem)
+    public Node AStarSearch(Problem problem)
         {
             // ordered bag implementation from here - https://github.com/timdetering/Wintellect.PowerCollections
             OrderedBag<NodePriorityPair> frontier = new OrderedBag<NodePriorityPair>();
